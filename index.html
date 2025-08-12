@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculator</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <input type="text" id="res" readonly>
+    <table>
+        <tr>
+            <td><Button onclick="append(7)"><b>7</b></Button></td>
+            <td><Button onclick="append(8)"><b>8</b></Button></td>
+            <td><Button onclick="append(9)"><b>9</b></Button></td>
+            <td><Button onclick="operate('+')"><b>+</b></Button></td>
+        </tr>
+        <tr>
+            <td><Button onclick="append(4)"><b>4</b></Button></td>
+            <td><Button onclick="append(5)"><b>5</b></Button></td>
+            <td><Button onclick="append(6)"><b>6</b></Button></td>
+            <td><Button onclick="operate('-')"><b>-</b></Button></td>
+        </tr>
+        <tr>
+            <td><Button onclick="append(1)"><b>1</b></Button></td>
+            <td><Button onclick="append(2)"><b>2</b></Button></td>
+            <td><Button onclick="append(3)"><b>3</b></Button></td>
+            <td><Button onclick="operate('*')"><b>*</b></Button></td>
+        </tr>
+        <tr>
+            <td><Button onclick="append(0)"><b>0</b></Button></td>
+            <td><Button onclick="clearresult()"><b>C</b></Button></td>
+            <td><Button onclick="calculate()"><b>=</b></Button></td>
+            <td><Button onclick="operate('/')"><b>/</b></Button></td>
+        </tr>
+    </table>
+</body>
+<script src="index.js"></script>
+</html>
